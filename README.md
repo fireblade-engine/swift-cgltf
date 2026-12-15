@@ -3,6 +3,8 @@
 [![license](https://img.shields.io/badge/license-MIT-brightgreen.svg)](LICENSE)
 [![release](https://img.shields.io/github/v/release/fireblade-engine/swift-cgltf)](https://github.com/fireblade-engine/swift-cgltf/releases/latest)
 [![build](https://github.com/fireblade-engine/swift-cgltf/actions/workflows/dependency.yml/badge.svg?branch=main)](https://github.com/fireblade-engine/swift-cgltf/actions/workflows/dependency.yml)
+[![spi-swift-versions](https://img.shields.io/endpoint?url=https%3A%2F%2Fswiftpackageindex.com%2Fapi%2Fpackages%2Ffireblade-engine%2Fswift-cgltf%2Fbadge%3Ftype%3Dswift-versions)](https://swiftpackageindex.com/fireblade-engine/swift-cgltf)
+[![spi-swift-platforms](https://img.shields.io/endpoint?url=https%3A%2F%2Fswiftpackageindex.com%2Fapi%2Fpackages%2Ffireblade-engine%2Fswift-cgltf%2Fbadge%3Ftype%3Dplatforms)](https://swiftpackageindex.com/fireblade-engine/swift-cgltf)
 
 [cgLTF](https://github.com/jkuhlmann/cgltf), a glTF 2.0 loader in C, as a Swift package with prebuilt static libraries. Developed and maintained as part of the [Fireblade Game Engine project](https://github.com/fireblade-engine).
 
