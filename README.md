@@ -14,7 +14,7 @@
 
 swift-cgltf requires Swift 6.2 or later and Swift Package Manager (SPM). It supports macOS, iOS, tvOS, and visionOS (arm64), Linux (x86_64), and Windows (x86_64).
 
-Add it to your `Package.swift`, with `<version>` replaced by the [latest release](https://github.com/fireblade-engine/swift-cgltf/releases/latest):
+Add it to your `Package.swift`:
 
 ```swift
 // swift-tools-version: 6.2
@@ -24,7 +24,7 @@ let package = Package(
     name: "MyGame",
     platforms: [.macOS(.v15)],
     dependencies: [
-        .package(url: "https://github.com/fireblade-engine/swift-cgltf.git", exact: "<version>")
+        .package(url: "https://github.com/fireblade-engine/swift-cgltf.git", from: "1.15.0")
     ],
     targets: [
         .executableTarget(
