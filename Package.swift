@@ -11,7 +11,7 @@ let platforms: [SupportedPlatform] = []
 
 let package = Package(
     name: "swift-cgltf",
-    platforms: platforms,
+    platforms: platforms.isEmpty ? nil : platforms, // SwiftPM rejects an empty list
     products: [.library(name: "cgLTF", targets: ["cgLTF"])],
     targets: binaries + [
         .target(name: "cgLTF", dependencies: binaries.map { .target(name: $0.name) }),
